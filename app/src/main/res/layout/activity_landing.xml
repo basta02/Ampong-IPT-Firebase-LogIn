@@ -5,10 +5,9 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    tools:context=".LandingActivity">
 
     <!-- ======= Fullscreen Background ======= -->
-
     <ImageView
         android:id="@+id/backgroundImage"
         android:layout_width="0dp"
@@ -18,13 +17,12 @@
         android:src="@drawable/landing"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.0" />
+        app:layout_constraintTop_toTopOf="parent" />
 
+    <!-- App Logos -->
     <ImageView
-        android:id="@+id/titleLogo"
+        android:id="@+id/logo1"
         android:layout_width="355dp"
         android:layout_height="200dp"
         android:layout_marginTop="96dp"
@@ -35,9 +33,8 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-
     <ImageView
-        android:id="@+id/titleLogo"
+        android:id="@+id/logo2"
         android:layout_width="355dp"
         android:layout_height="350dp"
         android:layout_marginTop="248dp"
@@ -46,11 +43,10 @@
         android:src="@drawable/alogo"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        tools:ignore="DuplicateIds" />
+        app:layout_constraintTop_toTopOf="parent" />
 
     <ImageView
-        android:id="@+id/titleLogo"
+        android:id="@+id/logo3"
         android:layout_width="355dp"
         android:layout_height="200dp"
         android:layout_marginTop="456dp"
@@ -59,11 +55,10 @@
         android:src="@drawable/welcome"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        tools:ignore="DuplicateIds" />
+        app:layout_constraintTop_toTopOf="parent" />
 
     <ImageView
-        android:id="@+id/titleLogo"
+        android:id="@+id/logo4"
         android:layout_width="355dp"
         android:layout_height="200dp"
         android:layout_marginTop="544dp"
@@ -72,10 +67,33 @@
         android:src="@drawable/intromess"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        tools:ignore="DuplicateIds" />
+        app:layout_constraintTop_toTopOf="parent" />
 
+    <!-- Welcome Text -->
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome!"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="32dp"
+        app:layout_constraintTop_toBottomOf="@id/logo4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:gravity="center"/>
 
-
+    <!-- Logout Button -->
+    <Button
+        android:id="@+id/logoutButton"
+        android:layout_width="200dp"
+        android:layout_height="48dp"
+        android:text="Log Out"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#421313"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/welcomeText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
